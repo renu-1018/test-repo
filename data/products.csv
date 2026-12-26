@@ -1,0 +1,333 @@
+sku,category,brand,mrp_inr,active
+S0001,Mobiles,Pixon,43470,1
+S0001,Accessories,Pixon,47810,0
+S0002,Mobiles,Norde,8060,1
+S0003,Mobiles,Kavya,41490,1
+S0004,Mobiles,Lumio,22040,1
+S0005,Mobiles,Tarang,19110,1
+S0006,Mobiles,Tarang,41270,1
+S0007,Mobiles,Norde,51460,1
+S0008,Mobiles,Lumio,10560,1
+S0009,Mobiles,Pixon,15000,1
+S0010,Mobiles,Bharat Basic,28220,1
+S0011,Mobiles,Norde,53710,1
+S0012,Mobiles,Pixon,9590,1
+S0013,Mobiles,Ombra,8310,1
+S0014,Mobiles,Zenith,25780,1
+S0015,Mobiles,Lumio,35120,1
+S0016,Mobiles,Bharat Basic,26860,1
+S0017,Mobiles,Veltra,14240,1
+S0018,Mobiles,Ombra,49740,1
+S0019,Mobiles,Norde,15110,1
+S0020,Mobiles,Aurion,9840,1
+S0021,Mobiles,Lumio,39160,1
+S0022,Mobiles,Norde,8510,1
+S0023,Mobiles,Norde,13360,1
+S0024,Mobiles,Tarang,19180,1
+S0025,Mobiles,Pixon,21130,1
+S0026,Mobiles,Lumio,26060,1
+S0027,Mobiles,Zenith,13420,1
+S0028,Mobiles,Ombra,8070,1
+S0028,Accessories,Ombra,8870,0
+S0029,Mobiles,Pixon,19610,1
+S0030,Mobiles,Lumio,8010,1
+S0031,Mobiles,Bharat Basic,16090,1
+S0032,Mobiles,Ombra,45270,1
+S0033,Mobiles,Kavya,17170,1
+S0034,Mobiles,Bharat Basic,15630,1
+S0035,Mobiles,Bharat Basic,31990,1
+S0036,Mobiles,Veltra,35200,1
+S0037,Mobiles,Tarang,25250,1
+S0038,Mobiles,Tarang,9140,1
+S0039,Mobiles,Ombra,17900,1
+S0040,Mobiles,Aurion,19290,1
+S0041,Laptops,Lumio,40970,1
+S0042,Laptops,Zenith,47180,1
+S0043,Laptops,Veltra,33770,1
+S0044,Laptops,Norde,36980,1
+S0045,Laptops,Lumio,78230,1
+S0046,Laptops,Zenith,36370,1
+S0047,Laptops,Bharat Basic,30530,1
+S0048,Laptops,Zenith,51090,1
+S0049,Laptops,Lumio,58780,1
+S0050,Laptops,Norde,41670,1
+S0051,Laptops,Norde,134940,1
+S0052,Laptops,Norde,81460,1
+S0053,Laptops,Bharat Basic,107100,1
+S0054,Laptops,Zenith,38010,1
+S0055,Laptops,Bharat Basic,35570,1
+S0055,Accessories,Bharat Basic,39120,0
+S0056,Laptops,Bharat Basic,132860,1
+S0057,Laptops,Pixon,31070,1
+S0058,Laptops,Veltra,38050,1
+S0059,Laptops,Kavya,81100,1
+S0060,Laptops,Tarang,32570,1
+S0061,Laptops,Lumio,31380,1
+S0062,Laptops,Zenith,53520,1
+S0063,Laptops,Ombra,34210,1
+S0064,Laptops,Veltra,30290,1
+S0065,Laptops,Norde,117020,1
+S0066,Laptops,Ombra,72710,1
+S0067,Laptops,Norde,96950,1
+S0068,Laptops,Norde,43160,1
+S0069,Laptops,Bharat Basic,30710,1
+S0070,Laptops,Bharat Basic,116510,1
+S0071,Televisions,Bharat Basic,38960,1
+S0072,Televisions,Zenith,19000,1
+S0073,Televisions,Kavya,113470,1
+S0074,Televisions,Zenith,13510,1
+S0075,Televisions,Veltra,20350,1
+S0076,Televisions,Tarang,35970,1
+S0077,Televisions,Zenith,23050,1
+S0078,Televisions,Pixon,78790,1
+S0079,Televisions,Veltra,21900,1
+S0080,Televisions,Kavya,12010,1
+S0081,Televisions,Bharat Basic,12320,1
+S0082,Televisions,Aurion,36220,1
+S0082,Accessories,Aurion,39840,0
+S0083,Televisions,Tarang,35370,1
+S0084,Televisions,Norde,97890,1
+S0085,Televisions,Bharat Basic,78550,1
+S0086,Televisions,Norde,20680,1
+S0087,Televisions,Pixon,77310,1
+S0088,Televisions,Lumio,12040,1
+S0089,Televisions,Bharat Basic,20170,1
+S0090,Televisions,Zenith,64790,1
+S0091,Televisions,Lumio,15400,1
+S0092,Televisions,Tarang,48890,1
+S0093,Televisions,Kavya,54940,1
+S0094,Televisions,Tarang,54930,1
+S0095,Televisions,Kavya,39430,1
+S0096,Televisions,Bharat Basic,26560,1
+S0097,Televisions,Tarang,105890,1
+S0098,Televisions,Zenith,28260,1
+S0099,Televisions,Tarang,20180,1
+S0100,Televisions,Bharat Basic,22210,1
+S0101,Audio,Kavya,8810,1
+S0102,Audio,Pixon,6460,1
+S0103,Audio,Ombra,920,1
+S0104,Audio,Ombra,1450,1
+S0105,Audio,Ombra,5590,1
+S0106,Audio,Tarang,740,1
+S0107,Audio,Zenith,9600,1
+S0108,Audio,Zenith,1380,1
+S0109,Audio,Norde,3400,1
+S0109,Accessories,Norde,3740,0
+S0110,Audio,Kavya,3030,1
+S0111,Audio,Bharat Basic,780,1
+S0112,Audio,Zenith,2700,1
+S0113,Audio,Lumio,1510,1
+S0114,Audio,Ombra,700,1
+S0115,Audio,Ombra,740,1
+S0116,Audio,Aurion,6690,1
+S0117,Audio,Norde,14130,1
+S0118,Audio,Aurion,3220,1
+S0119,Audio,Pixon,13360,1
+S0120,Audio,Bharat Basic,7590,1
+S0121,Audio,Lumio,5910,1
+S0122,Audio,Zenith,4140,1
+S0123,Audio,Pixon,940,1
+S0124,Audio,Kavya,6270,1
+S0125,Audio,Zenith,6190,1
+S0126,Audio,Aurion,14400,1
+S0127,Audio,Zenith,2660,1
+S0128,Audio,Pixon,8970,1
+S0129,Audio,Zenith,1620,1
+S0130,Audio,Ombra,5190,1
+S0131,Audio,Bharat Basic,5060,1
+S0132,Audio,Norde,710,1
+S0133,Audio,Kavya,1010,1
+S0134,Audio,Zenith,3770,1
+S0135,Audio,Aurion,1940,1
+S0136,Audio,Norde,710,1
+S0136,Accessories,Norde,780,0
+S0137,Audio,Aurion,4500,1
+S0138,Audio,Lumio,840,1
+S0139,Audio,Ombra,3210,1
+S0140,Audio,Bharat Basic,990,1
+S0141,Audio,Aurion,13500,1
+S0142,Audio,Zenith,870,1
+S0143,Audio,Tarang,830,1
+S0144,Audio,Pixon,7310,1
+S0145,Audio,Bharat Basic,800,1
+S0146,Kitchen appliances,Pixon,5670,1
+S0147,Kitchen appliances,Lumio,2760,1
+S0148,Kitchen appliances,Pixon,1920,1
+S0149,Kitchen appliances,Kavya,1940,1
+S0150,Kitchen appliances,Ombra,9260,1
+S0151,Kitchen appliances,Ombra,13520,1
+S0152,Kitchen appliances,Kavya,4530,1
+S0153,Kitchen appliances,Ombra,1520,1
+S0154,Kitchen appliances,Veltra,16900,1
+S0155,Kitchen appliances,Tarang,1520,1
+S0156,Kitchen appliances,Norde,1500,1
+S0157,Kitchen appliances,Zenith,1930,1
+S0158,Kitchen appliances,Kavya,7080,1
+S0159,Kitchen appliances,Norde,10380,1
+S0160,Kitchen appliances,Aurion,1990,1
+S0161,Kitchen appliances,Zenith,2710,1
+S0162,Kitchen appliances,Kavya,5980,1
+S0163,Kitchen appliances,Tarang,3190,1
+S0163,Accessories,Tarang,3500,0
+S0164,Kitchen appliances,Kavya,5620,1
+S0165,Kitchen appliances,Ombra,14630,1
+S0166,Kitchen appliances,Bharat Basic,11760,1
+S0167,Kitchen appliances,Bharat Basic,8230,1
+S0168,Kitchen appliances,Veltra,2350,1
+S0169,Kitchen appliances,Veltra,2060,1
+S0170,Kitchen appliances,Tarang,7190,1
+S0171,Kitchen appliances,Bharat Basic,7100,1
+S0172,Kitchen appliances,Pixon,1530,1
+S0173,Kitchen appliances,Lumio,1940,1
+S0174,Kitchen appliances,Bharat Basic,3690,1
+S0175,Kitchen appliances,Norde,2740,1
+S0176,Kitchen appliances,Pixon,5820,1
+S0177,Kitchen appliances,Veltra,14500,1
+S0178,Kitchen appliances,Ombra,3130,1
+S0179,Kitchen appliances,Kavya,7140,1
+S0180,Kitchen appliances,Ombra,3740,1
+S0181,Kitchen appliances,Ombra,11240,1
+S0182,Kitchen appliances,Ombra,5070,1
+S0183,Kitchen appliances,Veltra,4790,1
+S0184,Kitchen appliances,Aurion,5020,1
+S0185,Kitchen appliances,Zenith,5740,1
+S0186,Kitchen appliances,Tarang,9610,1
+S0187,Kitchen appliances,Kavya,17080,1
+S0188,Kitchen appliances,Ombra,13080,1
+S0189,Kitchen appliances,Lumio,3560,1
+S0190,Kitchen appliances,Tarang,1660,1
+S0190,Accessories,Tarang,1820,0
+S0191,Home appliances,Veltra,23960,1
+S0192,Home appliances,Aurion,18120,1
+S0193,Home appliances,Norde,52880,1
+S0194,Home appliances,Norde,39210,1
+S0195,Home appliances,Bharat Basic,15270,1
+S0196,Home appliances,Ombra,64180,1
+S0197,Home appliances,Aurion,41830,1
+S0198,Home appliances,Kavya,59860,1
+S0199,Home appliances,Veltra,23200,1
+S0200,Home appliances,Veltra,21660,1
+S0201,Home appliances,Bharat Basic,28630,1
+S0202,Home appliances,Ombra,15090,1
+S0203,Home appliances,Pixon,22970,1
+S0204,Home appliances,Bharat Basic,24800,1
+S0205,Home appliances,Lumio,16370,1
+S0206,Home appliances,Aurion,15010,1
+S0207,Home appliances,Lumio,20970,1
+S0208,Home appliances,Ombra,47890,1
+S0209,Home appliances,Tarang,15010,1
+S0210,Home appliances,Tarang,25950,1
+S0211,Home appliances,Veltra,15110,1
+S0212,Home appliances,Aurion,20410,1
+S0213,Home appliances,Pixon,34150,1
+S0214,Home appliances,Aurion,15830,1
+S0215,Home appliances,Zenith,22550,1
+S0216,Home appliances,Zenith,33730,1
+S0217,Home appliances,Pixon,17200,1
+S0217,Accessories,Pixon,18920,0
+S0218,Home appliances,Aurion,20740,1
+S0219,Home appliances,Bharat Basic,15180,1
+S0220,Home appliances,Zenith,18330,1
+S0221,Accessories,Ombra,620,1
+S0222,Accessories,Zenith,1430,1
+S0223,Accessories,Zenith,720,1
+S0224,Accessories,Kavya,200,1
+S0225,Accessories,Zenith,270,1
+S0226,Accessories,Lumio,440,1
+S0227,Accessories,Bharat Basic,210,1
+S0228,Accessories,Veltra,210,1
+S0229,Accessories,Lumio,800,1
+S0230,Accessories,Pixon,450,1
+S0231,Accessories,Lumio,1400,1
+S0232,Accessories,Pixon,660,1
+S0233,Accessories,Norde,1430,1
+S0234,Accessories,Norde,940,1
+S0235,Accessories,Norde,360,1
+S0236,Accessories,Pixon,200,1
+S0237,Accessories,Ombra,260,1
+S0238,Accessories,Kavya,1330,1
+S0239,Accessories,Norde,2340,1
+S0240,Accessories,Aurion,910,1
+S0241,Accessories,Tarang,440,1
+S0242,Accessories,Kavya,1600,1
+S0243,Accessories,Aurion,540,1
+S0244,Accessories,Veltra,250,1
+S0244,Audio,Veltra,270,0
+S0245,Accessories,Ombra,250,1
+S0246,Accessories,Norde,460,1
+S0247,Accessories,Tarang,270,1
+S0248,Accessories,Zenith,1430,1
+S0249,Accessories,Zenith,280,1
+S0250,Accessories,Aurion,240,1
+S0251,Accessories,Tarang,230,1
+S0252,Accessories,Ombra,610,1
+S0253,Accessories,Norde,200,1
+S0254,Accessories,Bharat Basic,520,1
+S0255,Accessories,Veltra,630,1
+S0256,Accessories,Kavya,520,1
+S0257,Accessories,Zenith,1370,1
+S0258,Accessories,Ombra,880,1
+S0259,Accessories,Aurion,1920,1
+S0260,Accessories,Bharat Basic,780,1
+S0261,Accessories,Bharat Basic,1780,1
+S0262,Accessories,Ombra,300,1
+S0263,Accessories,Aurion,300,1
+S0264,Accessories,Ombra,250,1
+S0265,Accessories,Zenith,420,1
+S0266,Accessories,Veltra,260,1
+S0267,Accessories,Zenith,2200,1
+S0268,Accessories,Norde,250,1
+S0269,Accessories,Bharat Basic,910,1
+S0270,Accessories,Kavya,590,1
+S0271,Accessories,Lumio,990,1
+S0271,Audio,Lumio,1080,0
+S0272,Accessories,Ombra,230,1
+S0273,Accessories,Pixon,790,1
+S0274,Accessories,Kavya,330,1
+S0275,Accessories,Norde,340,1
+S0276,Accessories,Lumio,460,1
+S0277,Accessories,Aurion,960,1
+S0278,Accessories,Lumio,240,1
+S0279,Accessories,Kavya,480,1
+S0280,Accessories,Norde,270,1
+S0281,Wearables,Zenith,1620,1
+S0282,Wearables,Veltra,3720,1
+S0283,Wearables,Norde,6270,1
+S0284,Wearables,Ombra,6940,1
+S0285,Wearables,Pixon,1500,1
+S0286,Wearables,Aurion,4230,1
+S0287,Wearables,Aurion,15470,1
+S0288,Wearables,Pixon,4110,1
+S0289,Wearables,Veltra,7040,1
+S0290,Wearables,Veltra,3630,1
+S0291,Wearables,Bharat Basic,1680,1
+S0292,Wearables,Veltra,4410,1
+S0293,Wearables,Lumio,1900,1
+S0294,Wearables,Lumio,5490,1
+S0295,Wearables,Tarang,1560,1
+S0296,Wearables,Aurion,1680,1
+S0297,Wearables,Bharat Basic,1680,1
+S0298,Wearables,Veltra,3250,1
+S0298,Accessories,Veltra,3570,0
+S0299,Wearables,Kavya,24320,1
+S0300,Wearables,Tarang,6300,1
+S0301,Wearables,Aurion,12140,1
+S0302,Wearables,Ombra,20270,1
+S0303,Wearables,Norde,21480,1
+S0304,Wearables,Lumio,2780,1
+S0305,Wearables,Tarang,17200,1
+S0306,Wearables,Lumio,12750,1
+S0307,Wearables,Bharat Basic,1770,1
+S0308,Wearables,Kavya,3990,1
+S0309,Wearables,Bharat Basic,2200,1
+S0310,Wearables,Pixon,2970,1
+S0311,Wearables,Lumio,11140,1
+S0312,Wearables,Kavya,3190,1
+S0313,Wearables,Aurion,1720,1
+S0314,Wearables,Tarang,1730,1
+S0315,Wearables,Kavya,1860,1
+S0316,Wearables,Veltra,5970,1
+S0317,Wearables,Ombra,14800,1
+S0318,Wearables,Bharat Basic,24590,1
+S0319,Wearables,Ombra,7160,1
+S0320,Wearables,Pixon,2670,1
