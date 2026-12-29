@@ -81,11 +81,7 @@ for source in ["web", "app", "mkt"]:
         ].sum()
     )
 
-    if source == "mkt":
-        header_rejected = rejection_report.loc[
-            rejection_report["reason"] == "HEADER_MISMATCH", "rows"
-        ].sum()
-        source_received += int(header_rejected)
+    
 
     discount_rate = round(100 * discount / gross, 1) if gross else 0.0
     net_per_order = round(net / orders) if orders else 0
@@ -414,19 +410,57 @@ cursor.execute("""
     WHERE source = 'mkt'
 """)
 
-before, after = cursor.fetchone()
+
+# 8. Source verdicts
+
+source_data = results["by_source"]
+
+# Marketing: Is app the biggest by net revenue per active week?
+marketing_winner = max(
+    source_data,
+    key=lambda s: source_data[s]["net_per_active_week_inr"]
+)
+marketing = "confirmed" if marketing_winner == "app" else "rejected"
+
+# Merchandising: Are app orders worth the most per order?
+merchandising_winner = max(
+    source_data,
+    key=lambda s: source_data[s]["net_per_order_inr"]
+)
+merchandising = (
+    "confirmed" if merchandising_winner == "app" else "rejected"
+)
+
+# Finance: Can we verify marketplace revenue fell after week 3?
+cursor.execute("""
+    SELECT
+        COUNT(DISTINCT CASE WHEN week <= 3 THEN week END),
+        COUNT(DISTINCT CASE WHEN week > 3 THEN week END)
+    FROM sales
+    WHERE source = 'mkt'
+""")
+
+before_weeks, after_weeks = cursor.fetchone()
+
+finance = (
+    "cannot_tell"
+    if before_weeks == 0 or after_weeks == 0
+    else "confirmed" if before > after else "rejected"
+)
 
 results["claims"] = {
     "marketing": marketing,
     "merchandising": merchandising,
-    "finance": "cannot_tell"
+    "finance": finance
 }
+
 # 9. AI audit placeholders
-# Update these after completing ai/note_audit.md.
+# Update after completing ai/note_audit.md.
 results["ai_audit"] = {
-    "claims_checked": 2,
-    "claims_failed": 1
+    "claims_checked": 8,
+    "claims_failed": 5
 }
+
 
 # 10. Save exact assignment results.json
 with open("results.json", "w", encoding="utf-8") as file:

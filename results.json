@@ -69,12 +69,12 @@
         "Wearables": 109240326
     },
     "claims": {
-        "marketing": "web",
-        "merchandising": "mkt",
+        "marketing": "rejected",
+        "merchandising": "rejected",
         "finance": "cannot_tell"
     },
     "ai_audit": {
-        "claims_checked": 2,
-        "claims_failed": 1
+        "claims_checked": 8,
+        "claims_failed": 5
     }
 }

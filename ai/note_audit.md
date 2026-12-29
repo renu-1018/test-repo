@@ -1,20 +1,52 @@
-# AI Note Audit
+\# AI Note Audit
 
-## Purpose
-Review the AI-generated claims used in this project and check whether they are supported by the project data.
 
-## Claims Checked
-- Claim 1:
-  - Evidence:
-  - Result: PASS / FAIL
 
-- Claim 2:
-  - Evidence:
-  - Result: PASS / FAIL
+\## Purpose
 
-## Audit Summary
-- Total claims checked: Not yet counted
-- Claims failed: Not yet counted
+Check eight claims in the AI-generated note against actual project results.
 
-## Conclusion
-The AI-generated claims will be checked against the actual project results before being accepted.
+
+
+\## Claims Checked
+
+
+
+| Claim | Evidence | Result |
+
+|---|---|---|
+
+| 1. Received, kept and rejected row counts | Actual: 174,175 received, 138,066 kept, 36,109 rejected. AI figures were incorrect. | FAIL |
+
+| 2. App net revenue was approximately ₹9.7 crore | Actual: ₹971,464,975 (approximately ₹9.71 crore). | PASS |
+
+| 3. App's 20% discounts drove higher revenue | Actual discount rate: 11.9%. Causation is not established. | FAIL |
+
+| 4. Website earned more net revenue per active week than app | Website: ₹186,827,141; app: ₹161,910,829. | PASS |
+
+| 5. App is biggest and its orders are most valuable | App has highest total net revenue, but marketplace has highest net per order: ₹37,156. | FAIL |
+
+| 6. Marketplace revenue fell by half from week 4 | Cannot tell. Marketplace weeks 4–6 exports failed header validation. | FAIL |
+
+| 7. App discount rate is 7% higher than website | Actual: app 11.9%, website 4.9%; difference is 7 percentage points, not 7% relatively. | FAIL |
+
+| 8. Kept plus rejected equals received for every source | Source-week reconciliation checks passed. | PASS |
+
+
+
+\## Audit Summary
+
+\- Total claims checked: 8
+
+\- Claims passed: 3
+
+\- Claims failed: 5
+
+
+
+\## Conclusion
+
+The AI-generated note contains incorrect row counts, an unsupported causal statement, an incorrect combined channel-value claim, an unsupported marketplace trend, and an imprecise discount-rate comparison. The note must be corrected before business decisions are made from it.
+
+
+

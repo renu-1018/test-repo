@@ -4,7 +4,7 @@ import sqlite3
 connection = sqlite3.connect("database/sales.db")
 cursor = connection.cursor()
 
-with open("sql/queries.sql", "r") as file:
+with open("queries.sql", "r") as file:
     sql_script = file.read()
 
 queries = sql_script.split(";")

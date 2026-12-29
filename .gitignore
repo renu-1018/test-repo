@@ -5,5 +5,9 @@ venv/
 .env
 .DS_Store
 
+# Private input data and temporary test folder
+data/
+fresh_test/
+
+# Local database
 database/
-out/
