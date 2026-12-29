@@ -26,6 +26,9 @@ HEADERS = {
     ]
 }
 
+
+
+
 REASONS = [
     "HEADER_MISMATCH", "MISSING_KEY", "TEST_ORDER",
     "BAD_DATE", "BAD_MONEY", "BAD_QTY", "DUPLICATE"
@@ -89,7 +92,6 @@ def normalize_sku(value):
 
     return sku
 
-
 def get_fields(row, source):
     if source == "web":
         return (
@@ -111,13 +113,12 @@ def get_fields(row, source):
         row["city"], row["payment"]
     )
 
-
 def find_source(headers):
     for source, expected in HEADERS.items():
         if headers == expected:
             return source
-    return None
 
+    return None
 
 def get_week(filename):
     match = re.search(r"w(\d+)", filename.lower())

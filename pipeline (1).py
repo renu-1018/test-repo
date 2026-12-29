@@ -15,6 +15,49 @@ EXPECTED_HEADERS = {
     "app": ["OrderID", "OrderDate", "SKU", "Qty", "UnitPrice", "Discount", "City", "PayMode"],
     "mkt": ["order_ref", "order_dt", "sku", "units", "price_inr", "disc_inr", "city", "payment"],
 }
+HEADERS = {
+    "web": [
+        "order_id", "order_date", "sku", "qty",
+        "unit_price_inr", "discount_inr", "city", "pay_mode"
+    ],
+    "app": [
+        "OrderID", "OrderDate", "SKU", "Qty",
+        "UnitPrice", "Discount", "City", "PayMode"
+    ],
+    "mkt": [
+        "order_ref", "order_dt", "sku", "units",
+        "price_inr", "disc_inr", "city", "payment"
+    ]
+}
+
+# ADD THIS BELOW HEADERS
+MKT_PROMO_HEADERS = [
+    "order_ref", "order_dt", "sku", "units",
+    "price_inr", "promo_inr", "city", "payment"
+]
+
+REASONS = [
+    "HEADER_MISMATCH", "MISSING_KEY", "TEST_ORDER",
+    "BAD_DATE", "BAD_MONEY", "BAD_QTY", "DUPLICATE"
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 MKT_ALIAS_HEADER = ["order_ref", "order_dt", "sku", "units", "price_inr", "promo_inr", "city", "payment"]
 REASONS = ["HEADER_MISMATCH", "MISSING_KEY", "TEST_ORDER", "BAD_DATE", "BAD_MONEY", "BAD_QTY", "DUPLICATE"]
 DATE_FORMATS = {"web": "%Y-%m-%d", "app": "%d/%m/%Y", "mkt": "%d-%b-%Y"}
