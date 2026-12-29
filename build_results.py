@@ -458,7 +458,7 @@ results["claims"] = {
 # Update after completing ai/note_audit.md.
 results["ai_audit"] = {
     "claims_checked": 8,
-    "claims_failed": 5
+    "claims_failed": 6
 }
 
 

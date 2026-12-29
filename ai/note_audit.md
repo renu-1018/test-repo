@@ -18,7 +18,7 @@ Check eight claims in the AI-generated note against actual project results.
 
 | 1. Received, kept and rejected row counts | Actual: 174,175 received, 138,066 kept, 36,109 rejected. AI figures were incorrect. | FAIL |
 
-| 2. App net revenue was approximately ₹9.7 crore | Actual: ₹971,464,975 (approximately ₹9.71 crore). | PASS |
+| 2. App net revenue was INR 971,464,975, approximately INR 97.15 crore. The draft says INR 9.7 crore, which is incorrect by a factor of ten. | FAIL |
 
 | 3. App's 20% discounts drove higher revenue | Actual discount rate: 11.9%. Causation is not established. | FAIL |
 
@@ -38,15 +38,13 @@ Check eight claims in the AI-generated note against actual project results.
 
 \- Total claims checked: 8
 
-\- Claims passed: 3
+\- Claims passed: 2
 
-\- Claims failed: 5
+\- Claims failed: 6
 
 
 
 \## Conclusion
 
 The AI-generated note contains incorrect row counts, an unsupported causal statement, an incorrect combined channel-value claim, an unsupported marketplace trend, and an imprecise discount-rate comparison. The note must be corrected before business decisions are made from it.
-
-
 

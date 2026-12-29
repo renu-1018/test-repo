@@ -100,3 +100,25 @@ These metrics answer different business questions. Budget decisions should not r
 
 The alias what-if is a scenario, not part of the main validated results.
 
+\## Assumptions and Decisions
+
+
+
+1\. Only validated and kept sales rows are included in the main revenue calculations.
+
+2\. Revenue means net revenue after discounts.
+
+3\. Active weeks are weeks with valid sales records for that channel.
+
+4\. Net revenue per active week is calculated as total net revenue divided by active weeks.
+
+5\. Net revenue per order is calculated as total net revenue divided by distinct orders.
+
+6\. Rejected records are excluded from the main analysis.
+
+7\. App resend duplicates and Marketplace alias rows are treated as separate what-if scenarios, not added to the validated results.
+
+8\. Marketplace performance after week 3 cannot be confirmed because weeks 4-6 failed header validation.
+
+9\. Business decisions should compare total revenue, revenue per active week and revenue per order rather than relying on one metric alone.
+

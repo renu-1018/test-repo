@@ -75,6 +75,6 @@
     },
     "ai_audit": {
         "claims_checked": 8,
-        "claims_failed": 5
+        "claims_failed": 6
     }
 }
