@@ -122,3 +122,9 @@ The alias what-if is a scenario, not part of the main validated results.
 
 9\. Business decisions should compare total revenue, revenue per active week and revenue per order rather than relying on one metric alone.
 
+10\. Marketplace weeks 4, 5 and 6 were rejected due to reason 1 – HEADER\_MISMATCH. We will request corrected files instead of manually changing the headers.
+
+
+
+11\. The empty Web week 4 file was not treated as zero sales. We will request a resend from the source team.
+
